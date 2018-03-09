@@ -1,0 +1,1 @@
+Because the fetch was support by browser. if use the axios, need to install this package. i don't think install many packages was nice.

@@ -1,1 +1,1 @@
-Because the fetch was support by browser. if use the axios, need to install this package. i don't think install many packages was nice.
+Because the fetch was [support by browser](https://developer.mozilla.org/zh-CN/docs/Web/API/Fetch_API/Using_Fetch). if use the axios, need to install this package. i don't think install many packages was nice.
